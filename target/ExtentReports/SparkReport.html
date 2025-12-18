@@ -1,0 +1,772 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>FakeREST API Automation Report</title>
+<link rel="apple-touch-icon" href="spark/logo.png">
+<link rel="shortcut icon" href="spark/logo.png">
+<link rel="stylesheet" href="spark/spark-style.css">
+<link rel="stylesheet" href="spark/font-awesome.min.css">
+<script src="spark/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa bdd-report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('spark/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">API Automation Execution</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Dec 18, 2025 12:37:27 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">@sm2</a><a class="dropdown-item" href="#">@sm4</a><a class="dropdown-item" href="#">@sm3</a><a class="dropdown-item" href="#">@sm1</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Create and validate a user in FakeREST API</p>
+            <p class="text-sm">
+              <span>12:37:28 pm</span> / <span>00:00:03:061</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Create and validate a user in FakeREST API</h5>
+<span class='badge badge-success'>12.18.2025 12:37:28 pm</span>
+<span class='badge badge-danger'>12.18.2025 12:37:31 pm</span>
+<span class='badge badge-default'>00:00:03:061</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="3"><span class="badge log pass-bg mr-2">Pass</span>Create a user and validate response</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Faker_User_Steps.user_creates_a_user_with_id_name_and_password(java.lang.Integer,java.lang.String,java.lang.String)">
+                <span>Given User creates a user with id 0 , name "string" and password "string"</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Faker_User_Steps.user_should_get_status_code(java.lang.Integer)">
+                <span>Then User should get status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Faker_User_Steps.response_should_contain_username(java.lang.String)">
+                <span>And Response should contain username "string"</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">CoverPhotos API Testing</p>
+            <p class="text-sm">
+              <span>12:37:31 pm</span> / <span>00:00:06:216</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">CoverPhotos API Testing</h5>
+<span class='badge badge-success'>12.18.2025 12:37:31 pm</span>
+<span class='badge badge-danger'>12.18.2025 12:37:37 pm</span>
+<span class='badge badge-default'>00:00:06:216</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="9"><span class="badge log pass-bg mr-2">Pass</span>Create a new CoverPhoto and validate the response</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_creates_a_cover_photo_with_id_id_book_and_url(java.lang.Integer,java.lang.Integer,java.lang.String)">
+                <span>Given User creates a cover photo with id 15, idBook 12 and url "https://wallpaperaccess.com/full/3228833.jpg"</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.cover_photo_response_should_contain_id_book(java.lang.Integer)">
+                <span>And CoverPhoto response should contain idBook 12</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="14"><span class="badge log pass-bg mr-2">Pass</span>Get a CoverPhoto by ID</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_retrieves_the_cover_photo_with_id(java.lang.Integer)">
+                <span>Given User retrieves the cover photo with id 10</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.response_should_contain_cover_photo_id(java.lang.Integer)">
+                <span>And Response should contain cover photo id 10</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="19"><span class="badge log pass-bg mr-2">Pass</span>Update a CoverPhoto by ID</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_updates_the_cover_photo_with_id_to_have_bid_id_book_and_url(java.lang.Integer,java.lang.Integer,java.lang.Integer,java.lang.String)">
+                <span>Given User updates the cover photo with id 7 to have bid 15 idBook 15 and url "https://www.wpbeginner.com/wp-content/uploads/2023/10/preview-of-an-image-in-jpeg.jpg"</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.cover_photo_response_should_contain_id_book(java.lang.Integer)">
+                <span>And CoverPhoto response should contain idBook 15</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="24"><span class="badge log pass-bg mr-2">Pass</span>Delete a CoverPhoto by ID</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_deletes_the_cover_photo_with_id(java.lang.Integer)">
+                <span>Given User deletes the cover photo with id 9</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">FackerApi Books APII Testing</p>
+            <p class="text-sm">
+              <span>12:37:37 pm</span> / <span>00:00:07:473</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">FackerApi Books APII Testing</h5>
+<span class='badge badge-success'>12.18.2025 12:37:37 pm</span>
+<span class='badge badge-danger'>12.18.2025 12:37:45 pm</span>
+<span class='badge badge-default'>00:00:07:473</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="29"><span class="badge log pass-bg mr-2">Pass</span>Get All the Books List and validate the Response</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.get_all_the_books_details()">
+                <span>Given get all the booksDetails</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.should_recieve_the_response()">
+                <span>Then should recieve the response</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="34"><span class="badge log pass-bg mr-2">Pass</span>Get the specific Book by ID</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.user_retrives_the_book_with_id(java.lang.Integer)">
+                <span>Given user retrives the Book with id 12</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.response_should_contain_book_id(java.lang.Integer)">
+                <span>And Response should contain book id 12</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="39"><span class="badge log pass-bg mr-2">Pass</span>Create the new book and validate the Response</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.user_add_new_book_with_id_title_description_page_count_excerpt_publish_date(java.lang.Integer,java.lang.String,java.lang.String,java.lang.Integer,java.lang.String,java.lang.String)">
+                <span>Given user add new book with id 15, title "MonikaBook1", description "Details of life", pageCount 100, excerpt "Flowers are the reproductive structures of flowering plants (angiosperms), typically possessing colorful petals or sepals and containing the reproductive organs (stamens and pistils) involved in seed and fruit development. They are often the most vibrant and fragrant parts of a plant, attracting pollinators like bees and other insects.", publishDate "2025-07-28T05:14:54.056Z"</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.new_book_response_should_contains_title_description_and_page_count(java.lang.String,java.lang.String,java.lang.Integer)">
+                <span>And new book response should contains title "MonikaBook1",description "Details of life" and pageCount 100</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="44"><span class="badge log pass-bg mr-2">Pass</span>Change the book details by ID</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.change_the_book_details_with_id_to_have_id_title_description_page_count_excerpt_publish_date(java.lang.Integer,java.lang.Integer,java.lang.String,java.lang.String,java.lang.Integer,java.lang.String,java.lang.String)">
+                <span>Given change the Book details with ID 198 to have id 2000, title "Monika1234", description "Details of life", pageCount 20000, excerpt "Sun are the reproductive structures of flowering plants (angiosperms), typically possessing colorful petals or sepals and containing the reproductive organs (stamens and pistils) involved in seed and fruit development. They are often the most vibrant and fragrant parts of a plant, attracting pollinators like bees and other insects.", publishDate "2025-07-28T05:14:54.056Z"</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.changed_book_details_response_should_contains_title(java.lang.String)">
+                <span>And changed book details response should contains title "Monika1234"</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="49"><span class="badge log pass-bg mr-2">Pass</span>Delete the book by id</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_Books_Steps.delete_the_book_with_id(java.lang.Integer)">
+                <span>Given delete the book with id 198</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="com.fackerestapi.steps.Facker_coverPhoto_Steps.user_should_receive_status_code(java.lang.Integer)">
+                <span>Then User should receive status code 200</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">4</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@sm2</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@sm2</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:33 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='14'>Get a CoverPhoto by ID</a>
+<div class="">
+<span class="badge badge-default">CoverPhotos API Testing.Get a CoverPhoto by ID</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@sm4</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@sm4</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='24'>Delete a CoverPhoto by ID</a>
+<div class="">
+<span class="badge badge-default">CoverPhotos API Testing.Delete a CoverPhoto by ID</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@sm3</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@sm3</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:34 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='19'>Update a CoverPhoto by ID</a>
+<div class="">
+<span class="badge badge-default">CoverPhotos API Testing.Update a CoverPhoto by ID</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@sm1</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@sm1</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:31 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='9'>Create a new CoverPhoto and validate the response</a>
+<div class="">
+<span class="badge badge-default">CoverPhotos API Testing.Create a new CoverPhoto and validate the response</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Dec 18, 2025 12:37:27 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Dec 18, 2025 12:37:45 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Features Passed</p>
+<h3>3</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Features Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Features</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>3</b> features passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> features failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Scenarios</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='child-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>10</b> scenarios passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> scenarios failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Steps</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='grandchild-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>28</b> steps passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> steps failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Create and validate a user in FakeREST API":3.061,"CoverPhotos API Testing":6.216,"FackerApi Books APII Testing":7.473
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>@sm2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@sm4</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@sm3</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@sm1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 3,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 10,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 28,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="spark/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

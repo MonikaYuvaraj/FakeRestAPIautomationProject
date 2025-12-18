@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FakeREST API Suite">
+
+	<listeners>
+		<listener class-name="com.fackerestapi.utils.ExtentReportManager" />
+	</listeners>
+
+	<test thread-count="5" name="API Tests">
+		<classes>
+			<class name="com.fackerestapi.runner.Runner_Facker"/>
+		</classes>
+	</test>
+
+</suite>
